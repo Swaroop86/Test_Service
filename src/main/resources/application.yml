@@ -1,6 +1,6 @@
 # Simple REST Service Configuration
 server:
-  port: 8081
+  port: 8088
 
 spring:
   application:
