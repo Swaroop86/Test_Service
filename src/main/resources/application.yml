@@ -1,0 +1,29 @@
+# Simple REST Service Configuration
+server:
+  port: 8081
+
+spring:
+  application:
+    name: test_service
+  
+  # Profile configuration
+  profiles:
+    active: default
+
+# Logging configuration
+logging:
+  level:
+    com.example.demo: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+
+# Management endpoints
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
