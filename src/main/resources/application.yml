@@ -27,3 +27,13 @@ management:
   endpoint:
     health:
       show-details: always
+
+# .cursorrules
+mcp:
+  enabled: true
+  servers:
+    - postgresql-mcp
+  
+context:
+  - "Use the PostgreSQL MCP integration for database operations"
+  - "Generate code using the MCP server when asked about database integration"
